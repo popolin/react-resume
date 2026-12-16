@@ -17,8 +17,8 @@ export const highlights: HighlightEntry[] = [
     id: 'fintech',
     title: 'Fintech Platforms & Performance',
     description:
-      'At PayPal, I worked on payment middleware. At Clearco, query and concurrency fixes brought slow API responses from about 12 seconds down to 1.6 seconds.',
-    tags: ['PayPal', 'Clearco', '-86% latency'],
+      'At Clearco, query and concurrency fixes brought slow API responses from about 12 seconds down to 1.6 seconds.',
+    tags: ['Clearco', '-86% latency'],
   },
   {
     id: 'healthtech',

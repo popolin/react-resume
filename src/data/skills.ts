@@ -18,7 +18,7 @@ export const skillGroups: SkillGroupEntry[] = [
   {
     id: 'frontend-mobile',
     title: 'Frontend & Mobile',
-    items: ['React', 'Vue.js (Vue 2/3, Vite)', 'React Native', 'Ionic', 'Capacitor', 'JWT/OAuth', 'Auth0'],
+    items: ['React', 'Next.js', 'Vue.js (Vue 2/3, Vite)', 'React Native', 'Ionic', 'Capacitor', 'JWT/OAuth', 'Auth0'],
   },
   {
     id: 'data-messaging',
@@ -47,6 +47,6 @@ export const skillGroups: SkillGroupEntry[] = [
   {
     id: 'ai',
     title: 'AI & Emerging Engineering',
-    items: ['LLM Pipeline Integration', 'AI-Assisted Development', 'Automated Document Parsing'],
+    items: ['Downstream integration of LLM-parsed financial statements', 'AI-Assisted Development'],
   },
 ]

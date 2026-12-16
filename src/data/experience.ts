@@ -67,7 +67,7 @@ export const experience: ExperienceEntry[] = [
       'Prisma',
       'Vitest',
       'Playwright',
-      'LLM APIs',
+      'LLM pipeline integration (downstream)',
       'Docker',
       'Kubernetes',
       'Grafana',
@@ -139,29 +139,15 @@ export const experience: ExperienceEntry[] = [
     end: 'Mar 2023',
     emphasis: 'secondary',
     context:
-      'PayPal onboarding needed a middleware layer connecting React frontends to core Java payment APIs, serving millions of global transactions under strict security requirements.',
+      'Part-time contract focused on React frontend development.',
     contributions: [
       {
-        label: 'Full-stack & middleware layer',
+        label: 'Frontend development',
         detail:
-          'Engineered high-concurrency Node.js/TypeScript BFF middleware services connecting React frontends with core Java payment APIs for global merchant onboarding.',
-      },
-      {
-        label: 'High-concurrency resilience',
-        detail:
-          'Diagnosed and resolved production memory leaks, race conditions, and async execution bottlenecks across high-traffic microservices under strict security SLAs.',
+          'Worked on React-based frontend tasks within a defined contract scope.',
       },
     ],
-    technologies: [
-      'Node.js',
-      'TypeScript',
-      'JavaScript (ES6+)',
-      'React.js',
-      'Java Core APIs',
-      'RESTful Microservices',
-      'High-Concurrency Systems',
-      'BFF Architecture',
-    ],
+    technologies: ['React.js', 'TypeScript', 'JavaScript (ES6+)'],
   },
   {
     id: 'digital-trends',
@@ -170,7 +156,7 @@ export const experience: ExperienceEntry[] = [
     title: 'Senior Software Engineer',
     location: 'Portland, OR (Remote)',
     start: 'Feb 2021',
-    end: 'Jul 2022',
+    end: 'Jun 2022',
     emphasis: 'compact',
     context:
       'A media platform with a monolithic engine struggling to keep up with high-traffic catalog search and ad delivery.',

@@ -36,7 +36,7 @@ export const knowledgeBase: KnowledgeEntry[] = [
     id: 'backend-experience',
     keywords: ['backend', 'back-end', 'back end', 'server-side', 'server side'],
     answer:
-      "Michel has 24+ years of backend engineering experience, with deep specialization in Node.js (v14–v24+) and TypeScript, plus a strong foundation in Java and Ruby on Rails. He's built high-concurrency BFF services at PayPal, event-driven pipelines at Clearco, and GraphQL/NestJS platforms at Clipboard Health.",
+      "Michel has 24+ years of backend engineering experience, with deep specialization in Node.js (v14–v24+) and TypeScript, plus a strong foundation in Java and Ruby on Rails. He's built event-driven pipelines at Clearco and GraphQL/NestJS platforms at Clipboard Health.",
   },
   {
     id: 'node-typescript',
@@ -48,7 +48,7 @@ export const knowledgeBase: KnowledgeEntry[] = [
     id: 'fintech',
     keywords: ['fintech', 'financial', 'payments', 'payment'],
     answer:
-      'Yes. Michel currently works at Clearco on financial ingestion pipelines — where he cut critical API response times by ~86% — and previously built high-concurrency payment middleware at PayPal supporting millions of onboarding transactions.',
+      'Yes. Michel currently works at Clearco on financial ingestion pipelines, where he cut critical API response times by ~86%. He also completed a part-time React frontend contract at PayPal.',
   },
   {
     id: 'clearco',
@@ -72,7 +72,7 @@ export const knowledgeBase: KnowledgeEntry[] = [
     id: 'apis',
     keywords: ['api', 'apis', 'graphql', 'rest', 'restful', 'bff'],
     answer:
-      'Extensive API experience: GraphQL (Apollo and NestJS GraphQL) with complex nested resolvers at Clipboard Health, RESTful microservices and BFF middleware at PayPal and Clearco, and REST/GraphQL device-integration APIs at Trix Tecnologia.',
+      'Extensive API experience: GraphQL (Apollo and NestJS GraphQL) with complex nested resolvers at Clipboard Health, RESTful microservices at Clearco, and REST/GraphQL device-integration APIs at Trix Tecnologia.',
   },
   {
     id: 'ai-llm',

@@ -21,6 +21,10 @@ export function Footer() {
               <Mail size={20} className="shrink-0" aria-hidden="true" />
               <span className="break-all">{siteMeta.email}</span>
             </a>
+            <div className="mt-4 flex flex-col gap-2 text-sm text-ink-muted">
+              <a href={siteMeta.social.linkedin} target="_blank" rel="noreferrer" className="hover:text-accent-secondary">linkedin.com/in/popolin</a>
+              <a href={siteMeta.social.github} target="_blank" rel="noreferrer" className="hover:text-accent-secondary">github.com/popolin</a>
+            </div>
           </div>
           <div className="flex flex-wrap items-center gap-4">
             <SocialLinks includeEmail={false} />

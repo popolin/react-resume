@@ -12,6 +12,19 @@ export function Expertise() {
       title="Tools and certifications"
       description="The certifications I’ve earned and the technologies I’ve worked with."
     >
+      <div aria-labelledby="education-heading" className="mb-12">
+        <h3 id="education-heading" className="text-2xl font-semibold tracking-tight text-ink">Education</h3>
+        <ul className="mt-6 grid gap-4 md:grid-cols-2">
+          <li className="rounded-xl border border-accent/30 bg-surface/50 p-6">
+            <p className="font-medium text-ink">Postgraduate, Distributed Computing and OO Architecture</p>
+            <p className="mt-1 text-sm text-ink-muted">UnB · 2005–2007</p>
+          </li>
+          <li className="rounded-xl border border-accent/30 bg-surface/50 p-6">
+            <p className="font-medium text-ink">Bachelor’s in Computer Science</p>
+            <p className="mt-1 text-sm text-ink-muted">UNIP · 2000–2004</p>
+          </li>
+        </ul>
+      </div>
       <div aria-labelledby="certifications-heading">
         <h3 id="certifications-heading" className="text-2xl font-semibold tracking-tight text-ink">
           Certifications
