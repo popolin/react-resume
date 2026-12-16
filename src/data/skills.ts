@@ -18,7 +18,7 @@ export const skillGroups: SkillGroupEntry[] = [
   {
     id: 'frontend-mobile',
     title: 'Frontend & Mobile',
-    items: ['React', 'Next.js', 'Vue.js (Vue 2/3, Vite)', 'React Native', 'Ionic', 'Capacitor', 'JWT/OAuth', 'Auth0'],
+    items: ['React', 'Next.js', 'Vue.js (Vue 2/3)', 'Vite', 'React Native', 'Ionic', 'Capacitor', 'JWT/OAuth', 'Auth0'],
   },
   {
     id: 'data-messaging',
